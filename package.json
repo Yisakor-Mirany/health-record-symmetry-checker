@@ -1,0 +1,19 @@
+{
+  "name": "health-record-symmetry-checker",
+  "version": "1.0.0",
+  "description": "Check whether a patient health record stored as a singly linked list is symmetric (palindromic).",
+  "main": "src/isHealthRecordSymmetric.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "linked-list",
+    "palindrome",
+    "health-records",
+    "algorithms"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
